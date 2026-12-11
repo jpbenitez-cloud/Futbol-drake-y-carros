@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página de Juan Pablo</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #f4f6f9;
+        }
+
+        header {
+            padding: 70px 20px;
+            color: white;
+            text-align: center;
+            background: linear-gradient(135deg, #182848, #4b6cb7);
+            border-radius: 0 0 20px 20px;
+        }
+
+        section {
+            scroll-margin-top: 20px;
+        }
+
+        .carousel img {
+            height: 420px;
+            object-fit: cover;
+        }
+
+        .card-img-top,
+        .foto-comida {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .producto-imagen {
+            width: 100%;
+            height: 250px;
+            object-fit: contain;
+        }
+
+        .foto-testimonio {
+            width: 90px;
+            height: 90px;
+            object-fit: cover;
+        }
+
+        .redes-sociales a {
+            color: white;
+            font-size: 1.5rem;
+            text-decoration: none;
+        }
+
+        .redes-sociales a:hover {
+            opacity: 0.75;
+        }
+    </style>
+</head>
+
+<body>
+<div class="container">
+
+    <!-- Encabezado -->
+    <header id="inicio" class="mt-3">
+        <h1>¡Bienvenido a la página de Juan Pablo!</h1>
+        <p class="lead">Mis gustos, mi música y las cosas que disfruto</p>
+        <a href="#pasatiempos" class="btn btn-warning">Conoce mis gustos</a>
+    </header>
+
+    <!-- Bienvenida -->
+    <div class="alert alert-info mt-4" role="alert">
+        ¡Hola! Soy Juan Pablo Benítez. Me gusta el fútbol americano, Justin Jefferson, los Ferrari, Drake, Volver al futuro y la buena comida.
+    </div>
+
+    <!-- Menú de navegación -->
+    <nav class="navbar navbar-expand-lg bg-light rounded mb-4"
+        aria-label="Secciones de la página">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#inicio">Página de Juan Pablo</a>
+
+            <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu"
+                aria-controls="menu"
+                aria-expanded="false"
+                aria-label="Abrir o cerrar menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <div class="navbar-nav gap-2">
+                    <a href="#pasatiempos" class="btn btn-primary">Mis gustos</a>
+                    <a href="#comidas" class="btn btn-success">Mis comidas</a>
+                    <a href="#productos" class="btn btn-warning">Mis productos</a>
+                    <a href="#planes" class="btn btn-secondary">Mis planes</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Enlaces de navegación -->
+    <ul class="nav">
+        <li class="nav-item">
+            <a class="nav-link active" href="#pasatiempos">Mis gustos</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="#comidas">Mis comidas</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="#productos">Mis productos</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="#planes">Mis planes</a>
+        </li>
+    </ul>
+
+    <!-- Presentación -->
+    <section class="mt-4">
+        <h2>Un poco sobre mí</h2>
+        <h3>Me gusta aprender programación y crear páginas web.</h3>
+        <h4>Una de mis películas favoritas es Volver al futuro.</h4>
+        <h5>Me gusta escuchar la música de Drake.</h5>
+        <h6>Mis comidas favoritas son las hamburguesas, la pasta y la carne.</h6>
+    </section>
+
+    <!-- Carrusel -->
+    <section class="mt-4">
+        <h2 class="text-primary">Algunas de las cosas que me gustan</h2>
+
+        <div id="carrusel" class="carousel slide bg-dark rounded">
+            <div class="carousel-inner rounded">
+                <div class="carousel-item active">
+                    <img
+                        src="https://static.clubs.nfl.com/image/upload/vikings/lmerh0udluneggsw1k3v.jpg"
+                        class="d-block w-100"
+                        alt="Justin Jefferson">
+                </div>
+
+                <div class="carousel-item">
+                    <img
+                        src="https://images.unsplash.com/photo-1543071671-d678538d6618?auto=format&fit=crop&w=1200&q=85"
+                        class="d-block w-100"
+                        alt="Ferrari">
+                </div>
+
+                <div class="carousel-item">
+                    <img
+                        src="https://upload.wikimedia.org/wikipedia/commons/2/28/Drake_July_2016.jpg"
+                        class="d-block w-100"
+                        alt="Drake">
+                </div>
+            </div>
+
+            <button class="carousel-control-prev"
+                type="button"
+                data-bs-target="#carrusel"
+                data-bs-slide="prev"
+                aria-label="Imagen anterior">
+                <span class="carousel-control-prev-icon"
+                    aria-hidden="true"></span>
+            </button>
+
+            <button class="carousel-control-next"
+                type="button"
+                data-bs-target="#carrusel"
+                data-bs-slide="next"
+                aria-label="Imagen siguiente">
+                <span class="carousel-control-next-icon"
+                    aria-hidden="true"></span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Galería interactiva -->
+    <section id="galeriaInteractiva"
+        class="mt-4 p-4 bg-white rounded shadow-sm">
+        <h2 class="text-primary">Mi galería</h2>
+        <p>Pega el enlace de una imagen para agregarla.</p>
+
+        <label for="urlImagen" class="form-label">Enlace de la imagen</label>
+
+        <div class="input-group mb-3">
+            <input type="url"
+                class="form-control"
+                id="urlImagen"
+                placeholder="https://ejemplo.com/imagen.jpg">
+
+            <button type="button"
+                class="btn btn-primary"
+                id="agregarImagen">
+                <i class="bi bi-image"></i>
+                Agregar imagen
+            </button>
+        </div>
+
+        <div id="contenedorGaleria"
+            class="row row-cols-1 row-cols-md-3 g-3">
+        </div>
+    </section>
+
+    <!-- Tarjetas de gustos -->
+    <section class="mt-4">
+        <h2 class="text-primary">Mis gustos favoritos</h2>
+
+        <div class="row g-3">
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class="card h-100">
+                    <img
+                        src="https://static.clubs.nfl.com/image/upload/vikings/lmerh0udluneggsw1k3v.jpg"
+                        class="card-img-top"
+                        alt="Justin Jefferson">
+
+                    <div class="card-body">
+                        <h3 class="card-title">Justin Jefferson</h3>
+                        <p class="card-text">
+                            Me gusta el fútbol americano y admiro a Justin Jefferson.
+                        </p>
+                        <a href="#pasatiempos" class="btn btn-primary">Ver más</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class="card h-100">
+                    <img
+                        src="https://upload.wikimedia.org/wikipedia/commons/2/28/Drake_July_2016.jpg"
+                        class="card-img-top"
+                        alt="Drake">
+
+                    <div class="card-body">
+                        <h3 class="card-title">Música</h3>
+                        <p class="card-text">
+                            Disfruto escuchar las canciones de Drake.
+                        </p>
+                        <a href="#musica" class="btn btn-success">Ver más</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class="card h-100">
+                    <img
+                        src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1200&q=85"
+                        class="card-img-top"
+                        alt="Hamburguesa">
+
+                    <div class="card-body">
+                        <h3 class="card-title">Hamburguesa</h3>
+                        <p class="card-text">
+                            Las hamburguesas son una de mis comidas favoritas.
+                        </p>
+                        <a href="#comidas" class="btn btn-warning">Ver comidas</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class="card h-100">
+                    <img
+                        src="https://images.unsplash.com/photo-1543071671-d678538d6618?auto=format&fit=crop&w=1200&q=85"
+                        class="card-img-top"
+                        alt="Ferrari">
+
+                    <div class="card-body">
+                        <h3 class="card-title">Ferrari</h3>
+                        <p class="card-text">
+                            Me gustan los autos deportivos, especialmente Ferrari.
+                        </p>
+                        <a href="#pasatiempos" class="btn btn-danger">Ver más</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Producto y carrito de compras -->
+    <section id="productos" class="mt-4">
+        <h2 class="text-primary">Conoce mis productos favoritos</h2>
+
+        <div class="row justify-content-center g-4 align-items-start">
+
+            <!-- Guantes Nike Vapor Jet 8.0 -->
+            <div class="col-12 col-md-6 col-lg-5">
+                <div class="card h-100 border-success border-2">
+                    <img
+                        src="https://static.nike.com/a/images/t_PDP_1728_v1/f_auto,q_auto:eco/ed15920c-2101-4630-8851-0fde554121d5/NIKE+VAPOR+JET+8.0+FG.png"
+                        class="producto-imagen mx-auto mt-3"
+                        alt="Guantes Nike Vapor Jet 8.0">
+
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Guantes Nike Vapor Jet 8.0</h5>
+
+                        <p class="card-text">
+                            Guantes de fútbol americano Nike Vapor Jet 8.0, ideales para entrenar y jugar.
+                        </p>
+
+                        <h4 class="text-success">$1,500.00</h4>
+
+                        <p id="mensajeProducto"
+                            class="text-success fw-bold"
+                            aria-live="polite">
+                        </p>
+
+                        <button type="button"
+                            class="btn btn-success mb-2"
+                            id="seleccionarProducto">
+                            <i class="bi bi-cart-plus"></i>
+                            Seleccionar producto
+                        </button>
+
+                        <button type="button"
+                            class="btn btn-danger mb-2"
+                            id="retirarProducto">
+                            <i class="bi bi-cart-dash"></i>
+                            Retirar producto
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Carrito -->
+            <div class="col-12 col-md-6 col-lg-5">
+                <div class="card shadow-sm">
+                    <div class="card-header bg-dark text-white">
+                        <h5 class="mb-0">
+                            <i class="bi bi-cart3"></i>
+                            Mi carrito de compras
+                            <span id="cartCount"
+                                class="badge bg-warning text-dark">0</span>
+                        </h5>
+                    </div>
+
+                    <ul id="cartItems" class="list-group list-group-flush">
+                        <li id="cartEmpty"
+                            class="list-group-item text-secondary">
+                            Tu carrito está vacío.
+                        </li>
+                    </ul>
+
+                    <div class="card-body">
+                        <hr>
+                        <h5>Total de compra:</h5>
+                        <h3 id="cartTotal" class="text-success">$0.00</h3>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section id="testimonios" class="mt-4">
+        <h2 class="text-primary">Testimonios</h2>
+        <p class="text-center">Esto es lo que dicen mis amigos.</p>
+
+        <div class="row g-3">
+            <div class="col-12 col-md-4">
+                <div class="card h-100 text-center shadow">
+                    <div class="card-body">
+                        <img
+                            src="IMG/Testimonio 1.png"
+                            class="rounded-circle mx-auto foto-testimonio"
+                            alt="Foto de Ana González">
+
+                        <h5 class="card-title mt-2">Ana González</h5>
+                        <p class="card-text">
+                            “A Juan Pablo le gusta mucho el fútbol americano y siempre habla de Justin Jefferson.”
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <div class="card h-100 text-center shadow">
+                    <div class="card-body">
+                        <img
+                            src="IMG/Testimonio 2.png"
+                            class="rounded-circle mx-auto foto-testimonio"
+                            alt="Foto de José Gómez">
+
+                        <h5 class="card-title mt-2">José Gómez</h5>
+                        <p class="card-text">
+                            “Siempre pone música de Drake y arma buen ambiente.”
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <div class="card h-100 text-center shadow">
+                    <div class="card-body">
+                        <img
+                            src="IMG/Testimonio 3.png"
+                            class="rounded-circle mx-auto foto-testimonio"
+                            alt="Foto de Fernanda Hernández">
+
+                        <h5 class="card-title mt-2">Fernanda Hernández</h5>
+                        <p class="card-text">
+                            “Sus comidas favoritas son las hamburguesas, la pasta
+                            y la carne.”
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pasatiempos -->
+    <section class="mt-4">
+        <h2 id="pasatiempos">Cosas que disfruto</h2>
+        <ul>
+            <li>Ver Volver al futuro</li>
+            <li>Escuchar música de Drake</li>
+            <li>Aprender programación</li>
+            <li>Ver partidos de Justin Jefferson y entrenar fútbol americano</li>
+            <li>Conocer autos deportivos Ferrari</li>
+            <li>Comer hamburguesas, pasta y carne</li>
+        </ul>
+    </section>
+
+    <!-- Pestañas -->
+    <section class="mt-4">
+        <h2>Conoce más sobre mis gustos</h2>
+
+        <ul class="nav nav-tabs">
+            <li class="nav-item">
+                <button class="nav-link active"
+                    data-bs-toggle="tab"
+                    data-bs-target="#peliculas"
+                    type="button">
+                    Películas
+                </button>
+            </li>
+
+            <li class="nav-item">
+                <button class="nav-link"
+                    data-bs-toggle="tab"
+                    data-bs-target="#musica"
+                    type="button">
+                    Música
+                </button>
+            </li>
+
+            <li class="nav-item">
+                <button class="nav-link"
+                    data-bs-toggle="tab"
+                    data-bs-target="#comidaFavorita"
+                    type="button">
+                    Comida
+                </button>
+            </li>
+        </ul>
+
+        <div class="tab-content mt-3">
+            <div class="tab-pane fade show active" id="peliculas">
+                <h3>Volver al futuro</h3>
+                <p>Una de mis películas favoritas es Volver al futuro.</p>
+                <img
+                        src="https://image.tmdb.org/t/p/w780/fNOH9f1aA7XRTzl1sAOx9iF553Q.jpg"
+                    class="img-fluid rounded"
+                    alt="Volver al futuro">
+            </div>
+
+            <div class="tab-pane fade" id="musica">
+                <h3>Drake</h3>
+                <p>Me gusta escuchar la música de Drake.</p>
+                <img
+                        src="https://upload.wikimedia.org/wikipedia/commons/2/28/Drake_July_2016.jpg"
+                    class="img-fluid rounded"
+                    alt="Drake">
+            </div>
+
+            <div class="tab-pane fade" id="comidaFavorita">
+                <h3>Hamburguesas, pasta y carne</h3>
+                <p>Estas son algunas de mis comidas favoritas.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comidas favoritas -->
+    <section class="mt-4">
+        <h2 id="comidas">Mis comidas favoritas</h2>
+
+        <ol>
+            <li>Hamburguesa</li>
+            <li>Pasta</li>
+            <li>Carne</li>
+        </ol>
+
+        <div class="row g-3">
+            <div class="col-12 col-md-4">
+                <img
+                        src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1200&q=85"
+                    class="foto-comida rounded"
+                    alt="Hamburguesa">
+            </div>
+
+            <div class="col-12 col-md-4">
+                <img
+                        src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=900&q=85"
+                    class="foto-comida rounded"
+                    alt="Pasta">
+            </div>
+
+            <div class="col-12 col-md-4">
+                <img
+                        src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=900&q=85"
+                    class="foto-comida rounded"
+                    alt="Carne">
+            </div>
+        </div>
+    </section>
+
+    <!-- Tabla de planes -->
+    <section class="mt-4">
+        <h2 id="planes">Mis planes para desconectarme</h2>
+
+        <div class="table-responsive">
+            <table class="table table-bordered table-striped">
+                <thead>
+                    <tr>
+                        <th>Tiempo disponible</th>
+                        <th>Plan</th>
+                        <th>Qué necesito</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>15 minutos</td>
+                        <td>Escuchar música</td>
+                        <td>Audífonos y canciones de Drake</td>
+                    </tr>
+                    <tr>
+                        <td>45 minutos</td>
+                        <td>Ver jugadas de Justin Jefferson</td>
+                        <td>Videos de fútbol americano y una hamburguesa</td>
+                    </tr>
+                    <tr>
+                        <td>2 horas</td>
+                        <td>Ver Volver al futuro</td>
+                        <td>Película y palomitas</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Lista interactiva de pendientes -->
+    <section id="pendientes" class="mt-4 p-4 bg-white rounded shadow-sm">
+        <h2 class="text-primary">
+            <i class="bi bi-list-check"></i>
+            Mis próximos planes
+        </h2>
+
+        <p>Agrega las actividades que te gustaría realizar.</p>
+
+        <label for="nuevaTarea" class="form-label">Nueva actividad</label>
+
+        <div class="input-group mb-3">
+            <input type="text"
+                class="form-control"
+                id="nuevaTarea"
+                placeholder="Escribe una actividad">
+
+            <button type="button"
+                class="btn btn-primary"
+                id="agregarTarea">
+                <i class="bi bi-plus-circle"></i>
+                Agregar
+            </button>
+        </div>
+
+        <ul id="listaTareas" class="list-group mb-3">
+            <li id="tarea1" class="list-group-item">Ver jugadas de Justin Jefferson</li>
+            <li id="tarea2" class="list-group-item">Entrenar fútbol americano con guantes Nike Vapor</li>
+            <li id="tarea3" class="list-group-item">Escuchar música de Drake</li>
+            <li id="tarea4" class="list-group-item">Ver Volver al futuro</li>
+            <li id="tarea5" class="list-group-item">Ver videos de Ferrari</li>
+            <li id="tarea6" class="list-group-item">Comer una hamburguesa</li>
+            <li id="tarea7" class="list-group-item">Preparar pasta</li>
+            <li id="tarea8" class="list-group-item">Comer un buen corte de carne</li>
+        </ul>
+
+        <button type="button"
+            class="btn btn-outline-danger"
+            id="eliminarTarea">
+            <i class="bi bi-trash"></i>
+            Eliminar primer pendiente
+        </button>
+    </section>
+
+    <!-- Panel lateral -->
+    <section class="mt-4">
+        <h2>Más información sobre mí</h2>
+
+        <button class="btn btn-primary"
+            type="button"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#panelJuanPablo">
+            Conoce más sobre Juan Pablo
+        </button>
+
+        <div class="offcanvas offcanvas-end"
+            tabindex="-1"
+            id="panelJuanPablo"
+            aria-labelledby="tituloPanel">
+
+            <div class="offcanvas-header">
+                <h5 id="tituloPanel">Acerca de Juan Pablo</h5>
+
+                <button type="button"
+                    class="btn-close"
+                    data-bs-dismiss="offcanvas"
+                    aria-label="Cerrar">
+                </button>
+            </div>
+
+            <div class="offcanvas-body">
+                <p>Me gusta Volver al futuro, escuchar a Drake, el fútbol americano y los autos Ferrari.</p>
+                <p>También disfruto las hamburguesas, la pasta y la carne.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulario -->
+    <section class="mt-4 p-4 border rounded bg-light">
+        <h2 class="text-center">¿Qué tanto tenemos en común?</h2>
+        <p class="text-center">Cuéntame un poco sobre tus gustos.</p>
+
+        <form id="formularioGustos">
+            <label for="nombre" class="form-label">¿Cómo te llamas?</label>
+            <input type="text"
+                class="form-control mb-3"
+                id="nombre"
+                placeholder="Escribe tu nombre"
+                required>
+
+            <label for="tema" class="form-label">
+                ¿Qué tema te gusta más?
+            </label>
+
+            <select class="form-select mb-3" id="tema" required>
+                <option value="" selected disabled>Elige una opción</option>
+                <option value="peliculas">Películas</option>
+                <option value="musica">Música</option>
+                <option value="comida">Comida</option>
+                <option value="programacion">Programación</option>
+                <option value="futbol">Fútbol americano</option>
+                <option value="autos">Autos deportivos</option>
+            </select>
+
+            <p>¿Qué haces en tu tiempo libre?</p>
+
+            <div class="form-check">
+                <input class="form-check-input"
+                    type="checkbox"
+                    id="peliculasCheck">
+                <label class="form-check-label" for="peliculasCheck">
+                    Ver películas
+                </label>
+            </div>
+
+            <div class="form-check">
+                <input class="form-check-input"
+                    type="checkbox"
+                    id="musicaCheck">
+                <label class="form-check-label" for="musicaCheck">
+                    Escuchar música
+                </label>
+            </div>
+
+            <div class="form-check mb-3">
+                <input class="form-check-input"
+                    type="checkbox"
+                    id="comidaCheck">
+                <label class="form-check-label" for="comidaCheck">
+                    Probar comida
+                </label>
+            </div>
+
+            <p>¿Qué tipo de música prefieres?</p>
+
+            <div class="form-check">
+                <input class="form-check-input"
+                    type="radio"
+                    name="musica"
+                    id="urbana">
+                <label class="form-check-label" for="urbana">
+                    Música urbana
+                </label>
+            </div>
+
+            <div class="form-check">
+                <input class="form-check-input"
+                    type="radio"
+                    name="musica"
+                    id="pop">
+                <label class="form-check-label" for="pop">
+                    Pop
+                </label>
+            </div>
+
+            <div class="form-check mb-3">
+                <input class="form-check-input"
+                    type="radio"
+                    name="musica"
+                    id="otroGenero">
+                <label class="form-check-label" for="otroGenero">
+                    Otro género
+                </label>
+            </div>
+
+            <label for="recomendacion" class="form-label">
+                Recomiéndame una película, canción o comida
+            </label>
+
+            <textarea class="form-control mb-3"
+                id="recomendacion"
+                rows="3"
+                placeholder="Escribe tu recomendación"></textarea>
+
+            <div class="d-flex flex-wrap gap-2">
+                <button type="submit" class="btn btn-primary">
+                    Enviar respuestas
+                </button>
+
+                <button type="reset" class="btn btn-secondary">
+                    Limpiar formulario
+                </button>
+            </div>
+        </form>
+    </section>
+
+    <!-- Pie de página -->
+    <footer class="d-flex flex-wrap justify-content-between
+        align-items-center gap-3 mt-4 mb-3 p-3 bg-dark text-white rounded">
+
+        <p class="mb-0">Página de Juan Pablo Benítez</p>
+
+        <div class="redes-sociales d-flex gap-3">
+            <a href="https://www.instagram.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram">
+                <i class="bi bi-instagram"></i>
+            </a>
+
+            <a href="https://www.tiktok.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="TikTok">
+                <i class="bi bi-tiktok"></i>
+            </a>
+
+            <a href="https://www.facebook.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Facebook">
+                <i class="bi bi-facebook"></i>
+            </a>
+
+            <a href="https://www.youtube.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="YouTube">
+                <i class="bi bi-youtube"></i>
+            </a>
+        </div>
+
+        <a href="#inicio" class="btn btn-light">Volver al inicio</a>
+    </footer>
+    <p class="small text-secondary">Foto de Drake: The Come Up Show, <a href="https://commons.wikimedia.org/wiki/File:Drake_July_2016.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> (recorte visual por CSS). Foto Ferrari: Luca Severin, Unsplash.</p>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
